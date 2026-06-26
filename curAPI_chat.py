@@ -1,7 +1,7 @@
 import requests
 
 # 配置信息
-API_KEY = "sk-4f748dc5d49844908349712d367bcb1e"  # DeepSeek API Key
+API_KEY = "**********************************"  #Your DeepSeek API Key
 BASE_URL = "https://api.deepseek.com/v1/chat/completions"
 MODEL = "deepseek-chat"  # 通用对话模型，也可使用 deepseek-coder
 

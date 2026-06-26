@@ -1,0 +1,10 @@
+{
+  "source": {
+    "kind": "uv",
+    "root": "."
+  },
+  "graphs": {
+    "travel_agent": "./AI_Travel_Manage.py:agent"
+  },
+  "env_file": ".env"
+}

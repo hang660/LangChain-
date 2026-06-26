@@ -3,7 +3,7 @@ from openai import OpenAI
 
 client = OpenAI(
     # 方案1：直接传入你的 DeepSeek API Key（适合快速测试）
-    api_key="sk-4f748dc5d49844908349712d367bcb1e",
+    api_key="**********************************",  # 替换为你的 DeepSeek API Key
     # 方案2：从环境变量读取（更安全，推荐正式使用）
     # api_key=os.environ.get("DEEPSEEK_API_KEY"),
     base_url="https://api.deepseek.com"
